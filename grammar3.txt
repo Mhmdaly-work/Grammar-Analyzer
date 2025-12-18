@@ -1,0 +1,1 @@
+(a,b,c,e)(S,A,B)(S->aA#B/A->aA|e/B->bBc|#)
